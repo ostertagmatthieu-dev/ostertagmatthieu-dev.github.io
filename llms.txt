@@ -16,7 +16,9 @@ The page exists in English (default), French (`?lang=fr`) and German (`?lang=de`
 
 ## Profiles
 
+- [CV (PDF)](https://ostertagmatthieu-dev.github.io/cv.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=CJ8z4rwAAAAJ)
+- [arXiv](https://arxiv.org/search/?query=Ostertag%2C+Matthieu&searchtype=author)
 - [OpenReview](https://openreview.net/profile?id=~Matthieu_Ostertag1)
 - [ORCID](https://orcid.org/0009-0002-3829-0536)
 - [GitHub](https://github.com/ostertagmatthieu-dev)

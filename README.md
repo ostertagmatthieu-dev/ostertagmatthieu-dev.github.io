@@ -8,6 +8,7 @@ Live at https://ostertagmatthieu-dev.github.io/ (English, `?lang=fr`, `?lang=de`
 | --- | --- |
 | `index.html` | The whole page: styles, EN/FR/DE translations and the animated SAAC-JEPA schematic, inline |
 | `404.html` | Served by GitHub Pages for any missing path (root-absolute URLs only) |
+| `cv.pdf` | One-page CV, public version (no phone number); linked from the page and `llms.txt` |
 | `photo.jpg`, `photo.webp` | Portrait (WebP 320 px served first, JPEG fallback) |
 | `og.jpg` | 1200×630 share image for LinkedIn, X, Slack… |
 | `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` | Icons |
