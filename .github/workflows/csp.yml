@@ -9,3 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Inline script hash matches the CSP meta tag
         run: python3 tools/csp.py --check
+      - name: French and German pages match index.html
+        run: python3 tools/i18n.py --check

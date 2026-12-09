@@ -5,32 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Strict CSP (GitHub Pages cannot send headers, so it lives in a meta tag). The script hash is
      generated: after editing the inline script, run `python3 tools/csp.py`. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yoo+kb7b3UbbqNiMkW+2IhZyMYa/zuNLNiLE+/4jj48=' 'strict-dynamic' https: 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types site">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XDdz3pBD9XO7UtKau3reBqCbwnOIY23Ve3wwEwMJGHM=' 'strict-dynamic' https: 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types site">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Matthieu Ostertag</title>
-<meta name="description" content="Matthieu Ostertag — engineering student at Mines Nancy working on world models for industrial machines: command-conditioned latent dynamics and cross-machine transfer.">
+<title>Matthieu Ostertag — World Models for Industrial Machines</title>
+<meta name="description" content="Matthieu Ostertag, engineering student at Mines Nancy joining École des Ponts (IP Paris) in 2027, builds JEPA world models for industrial machines and cross-machine transfer.">
 <meta name="author" content="Matthieu Ostertag">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="F1VABGIbDV20T39u4Xei3S14fDGY10jc1vO_dndObAw">
-<link rel="preload" href="fonts/heros-web-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/heros-web-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="/fonts/heros-web-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/heros-web-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://ostertagmatthieu-dev.github.io/">
 <link rel="alternate" hreflang="en" href="https://ostertagmatthieu-dev.github.io/">
-<link rel="alternate" hreflang="fr" href="https://ostertagmatthieu-dev.github.io/?lang=fr">
-<link rel="alternate" hreflang="de" href="https://ostertagmatthieu-dev.github.io/?lang=de">
+<link rel="alternate" hreflang="fr" href="https://ostertagmatthieu-dev.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://ostertagmatthieu-dev.github.io/de/">
 <link rel="alternate" hreflang="x-default" href="https://ostertagmatthieu-dev.github.io/">
 
-<link rel="manifest" href="site.webmanifest">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="ai-catalog" href="/.well-known/ai-catalog.json" type="application/json">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Matthieu Ostertag">
-<meta property="og:title" content="Matthieu Ostertag">
+<meta property="og:title" content="Matthieu Ostertag — World Models for Industrial Machines">
 <meta property="og:description" content="World models for industrial machines: command-conditioned latent dynamics and cross-machine transfer.">
 <meta property="og:url" content="https://ostertagmatthieu-dev.github.io/">
 <meta property="og:locale" content="en_GB">
@@ -44,13 +44,18 @@
 <meta property="profile:first_name" content="Matthieu">
 <meta property="profile:last_name" content="Ostertag">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Matthieu Ostertag">
+<meta name="twitter:title" content="Matthieu Ostertag — World Models for Industrial Machines">
 <meta name="twitter:description" content="World models for industrial machines: command-conditioned latent dynamics and cross-machine transfer.">
 <meta name="twitter:image" content="https://ostertagmatthieu-dev.github.io/og.jpg">
 <meta name="twitter:image:alt" content="Matthieu Ostertag — World models for industrial machines.">
 
 <link rel="me" href="https://github.com/ostertagmatthieu-dev">
 <link rel="me" href="https://orcid.org/0009-0002-3829-0536">
+<link rel="me" href="https://scholar.google.com/citations?user=CJ8z4rwAAAAJ">
+<link rel="me" href="https://openreview.net/profile?id=~Matthieu_Ostertag1">
+<link rel="me" href="https://huggingface.co/mostertag">
+<link rel="me" href="https://www.alphaxiv.org/@matthieu-ostertag">
+<link rel="me" href="https://www.linkedin.com/in/matthieu-ostertag/">
 
 <!-- Eviv Bulgroz ! Zorglangue : ?lang=zorg, ou tapez « zorglub » sur la page. -->
 
@@ -65,14 +70,17 @@
       "givenName": "Matthieu",
       "familyName": "Ostertag",
       "url": "https://ostertagmatthieu-dev.github.io/",
-      "image": "https://ostertagmatthieu-dev.github.io/photo.jpg",
-      "description": "Engineering student at Mines Nancy working on world models for industrial machines.",
+      "image": {"@type": "ImageObject", "url": "https://ostertagmatthieu-dev.github.io/photo.jpg", "width": 400, "height": 400},
+      "jobTitle": "Engineering student",
+      "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0002-3829-0536"},
+      "mainEntityOfPage": {"@id": "https://ostertagmatthieu-dev.github.io/#page"},
+      "description": "Engineering student at Mines Nancy, joining École nationale des ponts et chaussées (IP Paris) in 2027; works on JEPA world models for industrial machines and cross-machine transfer.",
       "affiliation": [
         {"@type": "CollegeOrUniversity", "name": "Mines Nancy", "url": "https://mines-nancy.univ-lorraine.fr/"},
         {"@type": "CollegeOrUniversity", "name": "Université de Lorraine", "url": "https://www.univ-lorraine.fr/"}
       ],
       "knowsLanguage": ["fr", "en", "de"],
-      "knowsAbout": ["world models", "JEPA", "latent dynamics", "transfer learning", "industrial machine learning", "CNC machining"],
+      "knowsAbout": ["world models", "JEPA", "latent dynamics", "transfer learning", "industrial machine learning", "CNC machining", "mechanical engineering"],
       "sameAs": [
         "https://scholar.google.com/citations?user=CJ8z4rwAAAAJ",
         "https://orcid.org/0009-0002-3829-0536",
@@ -84,12 +92,22 @@
       ]
     },
     {
+      "@type": "WebSite",
+      "@id": "https://ostertagmatthieu-dev.github.io/#website",
+      "url": "https://ostertagmatthieu-dev.github.io/",
+      "name": "Matthieu Ostertag",
+      "inLanguage": ["en", "fr", "de"],
+      "publisher": {"@id": "https://ostertagmatthieu-dev.github.io/#person"}
+    },
+    {
       "@type": "ProfilePage",
       "@id": "https://ostertagmatthieu-dev.github.io/#page",
       "url": "https://ostertagmatthieu-dev.github.io/",
-      "name": "Matthieu Ostertag",
+      "name": "Matthieu Ostertag — World Models for Industrial Machines",
       "inLanguage": "en",
-      "dateModified": "2026-12-08",
+      "isPartOf": {"@id": "https://ostertagmatthieu-dev.github.io/#website"},
+      "dateCreated": "2026-10-01",
+      "dateModified": "2026-12-09",
       "mainEntity": {"@id": "https://ostertagmatthieu-dev.github.io/#person"}
     },
     {
@@ -117,12 +135,12 @@
   @font-face {
     font-family: "Site Sans"; font-style: normal; font-weight: 400; font-display: optional;
     src: local("Helvetica Neue"), local("HelveticaNeue"), local("Helvetica"),
-         url("fonts/heros-web-regular.woff2") format("woff2");
+         url("/fonts/heros-web-regular.woff2") format("woff2");
   }
   @font-face {
     font-family: "Site Sans"; font-style: normal; font-weight: 700; font-display: optional;
     src: local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), local("Helvetica Bold"), local("Helvetica-Bold"),
-         url("fonts/heros-web-bold.woff2") format("woff2");
+         url("/fonts/heros-web-bold.woff2") format("woff2");
   }
 
   :root {
@@ -318,9 +336,9 @@
 
 <a class="skip" id="skip" href="#main">Skip to content</a>
 <nav class="lang wrap" id="lang" aria-label="Language">
-  <a href="?lang=en" hreflang="en" lang="en" aria-current="true">EN</a>
-  <a href="?lang=fr" hreflang="fr" lang="fr">FR</a>
-  <a href="?lang=de" hreflang="de" lang="de">DE</a>
+  <a href="/" hreflang="en" lang="en" aria-current="true">EN</a>
+  <a href="/fr/" hreflang="fr" lang="fr">FR</a>
+  <a href="/de/" hreflang="de" lang="de">DE</a>
 </nav>
 
 <div id="page">
@@ -346,18 +364,18 @@
       </p>
       <div class="links">
         <a class="email" href="#" data-i18n="email">Email</a><span class="sep" aria-hidden="true">/</span>
-        <a href="cv.pdf" type="application/pdf">CV</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://scholar.google.com/citations?user=CJ8z4rwAAAAJ">Scholar</a><span class="sep" aria-hidden="true">/</span>
+        <a href="/cv.pdf" type="application/pdf">CV</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://scholar.google.com/citations?user=CJ8z4rwAAAAJ">Scholar</a><span class="sep" aria-hidden="true">/</span>
         <a href="https://arxiv.org/search/?query=Ostertag%2C+Matthieu&amp;searchtype=author">arXiv</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://openreview.net/profile?id=~Matthieu_Ostertag1">OpenReview</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://orcid.org/0009-0002-3829-0536">ORCID</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://github.com/ostertagmatthieu-dev">GitHub</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://huggingface.co/mostertag">Hugging Face</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://www.alphaxiv.org/@matthieu-ostertag">alphaXiv</a><span class="sep" aria-hidden="true">/</span>
-        <a href="https://www.linkedin.com/in/matthieu-ostertag/">LinkedIn</a>
+        <a rel="me" href="https://openreview.net/profile?id=~Matthieu_Ostertag1">OpenReview</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://orcid.org/0009-0002-3829-0536">ORCID</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://github.com/ostertagmatthieu-dev">GitHub</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://huggingface.co/mostertag">Hugging Face</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://www.alphaxiv.org/@matthieu-ostertag">alphaXiv</a><span class="sep" aria-hidden="true">/</span>
+        <a rel="me" href="https://www.linkedin.com/in/matthieu-ostertag/">LinkedIn</a>
       </div>
     </div>
-    <div class="portrait"><span aria-hidden="true">MO</span><picture><source srcset="photo.webp" type="image/webp"><img src="photo.jpg" alt="Portrait of Matthieu Ostertag" data-i18n-alt="portraitAlt" width="160" height="160" decoding="async"></picture></div>
+    <div class="portrait"><span aria-hidden="true">MO</span><picture><source srcset="/photo.webp" type="image/webp"><img src="/photo.jpg" alt="Portrait of Matthieu Ostertag" data-i18n-alt="portraitAlt" width="160" height="160" decoding="async"></picture></div>
   </header>
 
   <section aria-labelledby="research">
@@ -495,7 +513,7 @@
 
 <footer class="wrap">
   <div class="rule" data-i18n="footer">
-    Last updated November 2026 · Layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>'s homepage.
+    Last updated December 2026 · Layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>'s homepage.
   </div>
 </footer>
 </div>
@@ -512,11 +530,17 @@
   var LANGS = ["en", "fr", "de"];
   var HTML_LANG = { en: "en", fr: "fr", de: "de", zorg: "fr-x-zorg" };
   var LABEL = { en: "EN", fr: "FR", de: "DE", zorg: "ZORG" };
+  /* Each language is a static page (index.html, fr/, de/: generated by tools/i18n.py), so
+     search engines index all three. The script only handles the zorg easter egg in place. */
+  var PATH = { en: "/", fr: "/fr/", de: "/de/" };
+  var PAGE_LANG = LANGS.indexOf(document.documentElement.lang) >= 0 ? document.documentElement.lang : "en";
+  var TITLE0 = document.title;
 
+  /* Meta descriptions per language; read by tools/i18n.py when it builds fr/ and de/. */
   var META = {
-    en: "Matthieu Ostertag — engineering student at Mines Nancy working on world models for industrial machines: command-conditioned latent dynamics and cross-machine transfer.",
-    fr: "Matthieu Ostertag — élève ingénieur à Mines Nancy, travaille sur les world models pour machines industrielles : dynamique latente conditionnée par les commandes et transfert entre machines.",
-    de: "Matthieu Ostertag — Ingenieurstudent an der Mines Nancy, forscht zu World Models für Industriemaschinen: befehlskonditionierte latente Dynamik und Transfer zwischen Maschinen."
+    en: "Matthieu Ostertag, engineering student at Mines Nancy joining École des Ponts (IP Paris) in 2027, builds JEPA world models for industrial machines and cross-machine transfer.",
+    fr: "Matthieu Ostertag, élève ingénieur à Mines Nancy qui rejoint l’École des Ponts (IP Paris) en 2027, développe des world models JEPA pour machines industrielles et le transfert entre machines.",
+    de: "Matthieu Ostertag, Ingenieurstudent an der Mines Nancy und ab 2027 an der École des Ponts (IP Paris), entwickelt JEPA-World-Models für Industriemaschinen und den Transfer zwischen Maschinen."
   };
 
   var T = {
@@ -542,7 +566,7 @@
       htwLinks: '<a href="https://hacktheworlds.fr/">site</a><span class="sep" aria-hidden="true">/</span><a href="https://www.youtube.com/watch?v=YAFjys3pn50">conférence inaugurale (vidéo)</a><span class="sep" aria-hidden="true">/</span><a href="https://hacktheworlds.fr/organisation.html">équipe</a>',
       htwText: 'Un hackathon de 24&nbsp;heures sur les world models et les architectures JEPA&nbsp;: 100&nbsp;étudiants d’écoles d’ingénieurs et d’universités françaises, sélectionnés en 25&nbsp;équipes de quatre, accompagnés toute la nuit par 18&nbsp;mentors, chercheurs et ingénieurs en IA. Parrainé par Yann LeCun, sous le haut patronage de Philippe Baptiste, ministre de l’Enseignement supérieur, de la Recherche et de l’Espace&nbsp;; organisé avec ESIEE Paris, Mines Nancy/ACADI et PR[AI]RIE, avec le soutien d’AI Factory France.',
       htwWinners: 'Projets lauréats&nbsp;: un JEPA temporel qui prédit la dynamique d’une EDP dans l’espace latent (Gray-Scott), un world model JEPA entraîné sur la dynamique simulée du cerveau de la drosophile, et un apprentissage auto-supervisé invariant à la rotation sur nuages de points. Le projet CNC ci-dessus y est né.',
-      footer: 'Dernière mise à jour&nbsp;: novembre 2026 · Mise en page inspirée de celle de <a href="https://jonbarron.info/">Jon Barron</a>.'
+      footer: 'Dernière mise à jour&nbsp;: décembre 2026 · Mise en page inspirée de celle de <a href="https://jonbarron.info/">Jon Barron</a>.'
     },
     de: {
       intro1: 'Ich studiere an der <a href="https://mines-nancy.univ-lorraine.fr/">Mines Nancy</a> (<a href="https://www.univ-lorraine.fr/">Université de Lorraine</a>) im Ingenieurstudiengang Génie Industriel et Matériaux (GIM). Ich arbeite an <strong>World Models für Industriemaschinen</strong>: latente Dynamikmodelle, die vorhersagen, wie sich ein Prozess unter möglichen Steuerbefehlen entwickelt – und ob dieses Wissen den Wechsel auf eine Maschine übersteht, die das Modell nie gesehen hat.',
@@ -566,7 +590,7 @@
       htwLinks: '<a href="https://hacktheworlds.fr/en/index.html">Website</a><span class="sep" aria-hidden="true">/</span><a href="https://www.youtube.com/watch?v=YAFjys3pn50">Eröffnungsvortrag (Video)</a><span class="sep" aria-hidden="true">/</span><a href="https://hacktheworlds.fr/en/organisation.html">Team</a>',
       htwText: 'Ein 24-Stunden-Hackathon zu World Models und JEPA-Architekturen: 100 Studierende französischer Ingenieurschulen und Universitäten in 25 Viererteams, die ganze Nacht über begleitet von 18 Mentorinnen und Mentoren aus KI-Forschung und -Entwicklung. Mit Yann LeCun als Schirmherr und unter der Ehrenschirmherrschaft von Philippe Baptiste, französischer Minister für Hochschulbildung, Forschung und Raumfahrt; organisiert mit ESIEE Paris, Mines Nancy/ACADI und PR[AI]RIE, mit Unterstützung von AI Factory France.',
       htwWinners: 'Siegerprojekte: ein zeitliches JEPA, das die Dynamik einer PDE im latenten Raum vorhersagt (Gray-Scott), ein JEPA-World-Model, trainiert auf der simulierten Gehirndynamik der Fruchtfliege, und rotationsinvariantes selbstüberwachtes Lernen auf Punktwolken. Das CNC-Projekt oben ist dort entstanden.',
-      footer: 'Zuletzt aktualisiert: November 2026 · Layout nach dem Vorbild der Homepage von <a href="https://jonbarron.info/">Jon Barron</a>.'
+      footer: 'Zuletzt aktualisiert: Dezember 2026 · Layout nach dem Vorbild der Homepage von <a href="https://jonbarron.info/">Jon Barron</a>.'
     }
   };
 
@@ -732,7 +756,7 @@
   var page = document.getElementById("page");
   var nav = document.getElementById("lang");
   var pristine = page.innerHTML;
-  var current = "en";
+  var current = PAGE_LANG;
   var dirty = false;            /* true once the DOM no longer matches the static English markup */
   var unmount = function () {};
   var pendingMount = null;
@@ -792,14 +816,14 @@
     if (SHOW_ZORG_IN_MENU || lang === "zorg") list.push("zorg");
     setHTML(nav, list.map(function (l) {
       var h = HTML_LANG[l];
-      return '<a href="?lang=' + l + '" data-lang="' + l + '" lang="' + h + '"' +
+      return '<a href="' + (l === "zorg" ? "?lang=zorg" : PATH[l]) + '" data-lang="' + l + '" lang="' + h + '"' +
         (l !== "zorg" ? ' hreflang="' + h + '"' : "") +
         (l === lang ? ' aria-current="true"' : "") + ">" + LABEL[l] + "</a>";
     }).join(""));
   }
 
   function apply(lang, firstLoad) {
-    if (lang !== "zorg" && LANGS.indexOf(lang) < 0) lang = "en";
+    if (lang !== "zorg" && LANGS.indexOf(lang) < 0) lang = PAGE_LANG;
     cancelMount();
     unmount();
     unmount = function () {};
@@ -821,14 +845,10 @@
       });
     }
     if (lang === "zorg") zorgify(page);
-    dirty = lang !== "en";
+    dirty = lang !== PAGE_LANG;
 
     document.documentElement.lang = HTML_LANG[lang];
-    document.title = lang === "zorg" ? zorgWord("Matthieu") + " " + zorgWord("Ostertag") : "Matthieu Ostertag";
-    var meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", META[src]);
-    var canon = document.querySelector('link[rel="canonical"]');
-    if (canon) canon.setAttribute("href", BASE + (lang === "en" || lang === "zorg" ? "" : "?lang=" + lang));
+    document.title = lang === "zorg" ? zorgWord("Matthieu") + " " + zorgWord("Ostertag") : TITLE0;
 
     if (skip) skip.textContent = lang === "zorg" ? SKIP.fr.replace(WORD, zorgWord) : SKIP[src];
     setEmail();
@@ -839,13 +859,16 @@
   }
 
   function choose(lang) {
+    if (lang !== "zorg" && lang !== PAGE_LANG && PATH[lang]) {
+      window.location.href = PATH[lang] + window.location.hash;
+      return;
+    }
     apply(lang);
     try {
       var url = new URL(window.location.href);
-      if (lang === "en") url.searchParams.delete("lang"); else url.searchParams.set("lang", lang);
+      if (lang === "zorg") url.searchParams.set("lang", "zorg"); else url.searchParams.delete("lang");
       window.history.replaceState(null, "", url.toString());
     } catch (e) {}
-    if (lang !== "zorg") { try { window.localStorage.setItem("lang", lang); } catch (e) {} }
   }
 
   nav.addEventListener("click", function (e) {
@@ -859,15 +882,15 @@
   document.addEventListener("keydown", function (e) {
     if (!e.key || e.key.length !== 1) return;
     typed = (typed + e.key.toLowerCase()).slice(-7);
-    if (typed === "zorglub") { typed = ""; choose(current === "zorg" ? "fr" : "zorg"); }
+    if (typed === "zorglub") { typed = ""; choose(current === "zorg" ? PAGE_LANG : "zorg"); }
   });
 
-  var initial = "en";
+  /* Old ?lang=fr / ?lang=de links now live at /fr/ and /de/. */
+  var initial = PAGE_LANG;
   try {
-    var q = new URLSearchParams(window.location.search).get("lang");
-    var saved = null;
-    try { saved = window.localStorage.getItem("lang"); } catch (e) {}
-    initial = (q || saved || "en").toLowerCase();
+    var q = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+    if (q === "zorg") initial = "zorg";
+    else if (q && q !== PAGE_LANG && PATH[q]) window.location.replace(PATH[q] + window.location.hash);
   } catch (e) {}
   apply(initial, true);
 

@@ -2,7 +2,7 @@
 
 > Personal homepage of Matthieu Ostertag, engineering student at Mines Nancy (Université de Lorraine), specialising in Industrial and Materials Engineering (GIM). He works on world models for industrial machines: latent dynamics models that predict how a process evolves under candidate commands, and whether that knowledge transfers to a machine the model has never seen. From 2027 he joins École nationale des ponts et chaussées (ENPC, Institut Polytechnique de Paris) through the "Talents" track (formation complémentaire intégrée), in the Department of Applied Mathematics and Computer Science (IMI).
 
-The page exists in English (default), French (`?lang=fr`) and German (`?lang=de`).
+The page exists in English (https://ostertagmatthieu-dev.github.io/), French (https://ostertagmatthieu-dev.github.io/fr/) and German (https://ostertagmatthieu-dev.github.io/de/).
 
 ## Research
 
