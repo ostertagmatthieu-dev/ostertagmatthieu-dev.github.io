@@ -20,6 +20,8 @@ The page exists in English (https://ostertagmatthieu-dev.github.io/), French (ht
 - [Google Scholar](https://scholar.google.com/citations?user=CJ8z4rwAAAAJ)
 - [arXiv](https://arxiv.org/search/?query=Ostertag%2C+Matthieu&searchtype=author)
 - [OpenReview](https://openreview.net/profile?id=~Matthieu_Ostertag1)
+- [Semantic Scholar](https://www.semanticscholar.org/author/Matthieu-Joseph-Paul-Ostertag/2499699184)
+- [ResearchGate](https://www.researchgate.net/profile/Matthieu-Ostertag-2)
 - [ORCID](https://orcid.org/0009-0002-3829-0536)
 - [GitHub](https://github.com/ostertagmatthieu-dev)
 - [Hugging Face](https://huggingface.co/mostertag)
